@@ -9,6 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- Add the `graph_reach` command, which reports how far and how fast information can travel through a graph and model before training it @kshirajahere
+
 - Add Graph-EFM ensemble forecasting with variational training and CRPS
   [\#712](https://github.com/mllam/neural-lam/pull/712) @Sir-Sloth-The-Lazy
 
